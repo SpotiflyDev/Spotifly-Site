@@ -1,4 +1,4 @@
-# spotifly-site
+# Spotifly-Site
 
 Publiczna, statyczna strona Spotifly (vanilla HTML/CSS/JS, bez frameworka i bez builda).
 Deploy: GitHub Pages z gałęzi `main`, folder główny (`/`).
