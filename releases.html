@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pl">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Releases — Spotifly</title>
+		<!-- TU WPISZE OPIS: uzupelnij content="" ponizej (meta description + og:description). -->
+		<meta name="description" content="" />
+		<meta property="og:type" content="website" />
+		<meta property="og:site_name" content="Spotifly" />
+		<meta property="og:title" content="Spotifly" />
+		<meta property="og:description" content="" />
+		<meta property="og:locale" content="pl_PL" />
+		<link rel="icon" type="image/png" href="assets/img/favicon.png" />
+		<link rel="stylesheet" href="assets/css/style.css" />
+		<script src="assets/js/app.js" defer></script>
+	</head>
+	<body>
+		<header class="site-header">
+			<a class="brand" href="index.html" aria-label="Spotifly — strona główna">
+				<img class="brand-logo" src="assets/img/logo.png" alt="" width="40" height="40" />
+				<span class="brand-name">Spotifly</span>
+			</a>
+			<nav class="site-nav" aria-label="Nawigacja">
+				<a class="nav-link" href="index.html">Start</a>
+				<a class="nav-link is-active" href="releases.html" aria-current="page">Releases</a>
+				<!-- TU DODAJ KOLEJNE ZAKLADKI: <a class="nav-link" href="...">...</a> -->
+			</nav>
+		</header>
+
+		<main class="page">
+			<section class="releases" aria-labelledby="releases-title">
+				<div class="releases-head">
+					<h1 id="releases-title">Releases</h1>
+					<span id="release-count" class="muted" aria-live="polite"></span>
+				</div>
+
+				<p id="releases-status" class="status" role="status">Ładowanie listy wydań…</p>
+
+				<div id="releases-error" class="error" role="alert" hidden>
+					<p class="error-title">Nie udało się pobrać listy wydań.</p>
+					<p id="releases-error-message" class="muted"></p>
+					<button id="releases-retry" type="button" class="btn btn-ghost">Spróbuj ponownie</button>
+				</div>
+
+				<ol id="releases-list" class="release-list"></ol>
+				<p id="releases-empty" class="muted" hidden>Brak wydań.</p>
+				<button id="releases-toggle" type="button" class="btn btn-ghost" hidden>
+					Pokaż starsze wersje
+				</button>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<img class="footer-logo" src="assets/img/favicon.png" alt="" width="24" height="24" />
+			<span>© <span data-year>2026</span> Spotifly</span>
+			<a href="https://github.com/SpotiflyDev/spotifly-site" target="_blank" rel="noopener noreferrer">
+				Repozytorium strony
+			</a>
+		</footer>
+	</body>
+</html>

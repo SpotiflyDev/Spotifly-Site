@@ -1,0 +1,14 @@
+﻿{
+  "latest": {
+    "version": "1.1.0",
+    "versionCode": 7,
+    "date": "2026-12-29",
+    "notes": "Spotifly 1.1.0",
+    "prerelease": false,
+    "apks": [
+      { "name": "Spotifly-1.1.0-foss.apk", "url": "https://github.com/SpotiflyDev/Spotifly/releases/download/v1.1.0/Spotifly-1.1.0-foss.apk" },
+      { "name": "Spotifly-1.1.0-gms.apk", "url": "https://github.com/SpotiflyDev/Spotifly/releases/download/v1.1.0/Spotifly-1.1.0-gms.apk" },
+      { "name": "Spotifly-1.1.0-izzy.apk", "url": "https://github.com/SpotiflyDev/Spotifly/releases/download/v1.1.0/Spotifly-1.1.0-izzy.apk" }
+    ]
+  }
+}
