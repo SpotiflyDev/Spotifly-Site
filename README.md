@@ -1,4 +1,4 @@
-# Spotifly-Site
+# Spotifly — strona
 
 Publiczna, statyczna strona Spotifly (vanilla HTML/CSS/JS, bez frameworka i bez builda).
 Deploy: GitHub Pages z gałęzi `main`, folder główny (`/`).
@@ -6,7 +6,7 @@ Deploy: GitHub Pages z gałęzi `main`, folder główny (`/`).
 ## Uruchomienie lokalnie
 
 ```powershell
-cd C:\dev\spotifly-site
+cd C:\dev\SpotiflyDev.github.io
 python -m http.server 8080
 # http://localhost:8080
 ```
